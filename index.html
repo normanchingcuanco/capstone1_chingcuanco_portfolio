@@ -19,7 +19,11 @@
     rel="stylesheet"
   >
 
-  <!-- Inter for headings -->
+  <!-- ===============================
+       NEW NOTE (TYPO UPGRADE):
+       Added Inter for headings (premium look).
+       Body remains IBM Plex Mono.
+  ================================ -->
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&display=swap"
     rel="stylesheet"
@@ -52,8 +56,6 @@
           <li class="nav-item"><a class="nav-link" href="#tools">Tools</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
         </ul>
-
-        <a class="btn btn-nav-cta ms-lg-3 mt-3 mt-lg-0" href="#contact">Let’s Talk</a>
       </div>
     </div>
   </nav>
@@ -61,13 +63,23 @@
   <!-- LANDING SECTION -->
   <section id="landing" class="min-vh-100 d-flex align-items-center premium-hero">
     <div class="container">
+      <!-- IMPORTANT:
+           align-items-center restores your former hero positioning (photo + text aligned)
+      -->
       <div class="row align-items-center justify-content-center gy-5">
 
         <!-- IMAGE -->
         <div class="col-12 col-md-5 text-center order-1 order-md-2">
+
+          <!-- ===============================
+               NEW NOTE (PORTRAIT FRAME):
+               This keeps the photo REAL (no AI),
+               and lets us control crop with object-position in CSS.
+          ================================ -->
           <div class="hero-img-container">
             <div class="hero-depth-overlay"></div>
             <div class="hero-glow-layer"></div>
+
             <img
               src="./images/norman2.jpg"
               alt="Norman Chingcuanco"
@@ -81,7 +93,7 @@
           <h1 class="fw-bold hero-title">Norman Chingcuanco</h1>
           <h2 class="hero-subtitle mb-3">Full Stack Web Developer</h2>
           <p class="hero-lead">
-            I build responsive, user-focused web apps — with clean UI, secure auth, and scalable APIs.
+            Career shifter transitioning into full-stack web development with over 15 years of experience delivering operational excellence, leading cross-functional teams, and partnering closely with product and engineering stakeholders in global, technology-driven organizations.
           </p>
 
           <div class="d-flex gap-3 justify-content-center justify-content-md-start mt-4 flex-wrap">
@@ -98,11 +110,173 @@
     </div>
   </section>
 
-  <!-- PROJECTS SECTION -->
+  <!-- =========================================================
+       PROJECTS SECTION (FIXED LAYOUT - CARD GRID)
+       Fixes oversized images + keeps consistent layout
+  ========================================================== -->
   <section id="projects" class="py-5">
     <div class="container">
-      <h2 class="text-center mb-5">My Projects</h2>
-      <!-- Your project rows remain unchanged -->
+
+      <h2 class="text-center mb-5 section-title">My Projects</h2>
+
+      <div class="row g-4">
+
+        <!-- Project Card 1 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <img src="./images/project1-ecommerce-api.png" alt="E-commerce API Documentation">
+            </div>
+            <div class="project-body">
+              <h5>E-commerce API Documentation</h5>
+              <p class="project-desc">
+                A dynamic e-commerce workflow management system featuring RESTful routes for order processing,
+                real-time inventory updates, and secure user authentication. Supports automated order reporting,
+                comprehensive product management, and a publicly documented backend API using Postman.
+              </p>
+              <a class="project-link" href="https://documenter.getpostman.com/view/50806062/2sBXc7M4q6">
+                View API Documentation →
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 2 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <img src="./images/project2-course-api.png" alt="Course Booking API Documentation">
+            </div>
+            <div class="project-body">
+              <h5>Course Booking API Documentation</h5>
+              <p class="project-desc">
+                RESTful API for managing course enrollments, featuring user registration,
+                authentication, and retrieval of user details. Supports course creation, updates,
+                archiving, activation, and student enrollment. Publicly documented using Postman.
+              </p>
+              <span class="project-coming">Coming Soon</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 3 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <img src="./images/project3-course.png" alt="Course Booking Application">
+            </div>
+            <div class="project-body">
+              <h5>Course Booking App</h5>
+              <p class="project-desc">
+                MERN stack course enrollment system featuring user registration, authentication,
+                and profile management. Authenticated users can manage courses while students
+                browse and enroll seamlessly.
+              </p>
+              <span class="project-coming">Coming Soon</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 4 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <img src="./images/project4-ecommerce.png" alt="E-commerce Web Application">
+            </div>
+            <div class="project-body">
+              <h5>E-commerce App</h5>
+              <p class="project-desc">
+                MERN e-commerce platform featuring a dynamic product catalog, real-time search,
+                secure checkout, and an admin dashboard with analytics and user management.
+              </p>
+              <span class="project-coming">Coming Soon</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 5 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <img src="./images/project5-airline-booking.png" alt="Airline Booking System Mockup">
+            </div>
+            <div class="project-body">
+              <h5>Airline Booking System Mockup</h5>
+              <p class="project-desc">
+                Side project showcasing an intuitive UI for flight search, seat selection,
+                and booking confirmation.
+              </p>
+              <span class="project-coming">Coming Soon</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 6 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <img src="./images/project6-airline-prototype.png" alt="Airline Booking System Prototype">
+            </div>
+            <div class="project-body">
+              <h5>Airline Booking System Prototype</h5>
+              <p class="project-desc">
+                Interactive prototype simulating end-to-end airline booking including
+                reservations, payments, and ticket management.
+              </p>
+              <span class="project-coming">Coming Soon</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- =========================================================
+           SHORT COURSES CAPSTONE (INCLUDED IN SAME CARD SYSTEM)
+      ========================================================== -->
+      <div class="short-course-section">
+        <h3 class="text-center mb-4 section-subtitle">Short Courses Capstone</h3>
+
+        <div class="row justify-content-center g-4">
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="project-card short-course-card">
+              <div class="project-img-wrapper short-course-img">
+                <img src="./images/online-learning.png" alt="Short Courses">
+              </div>
+              <div class="project-body text-center">
+                <h6>Short Courses Project</h6>
+                <p class="project-desc mb-0">Placeholder for your Short Courses capstone project.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="project-card short-course-card">
+              <div class="project-img-wrapper short-course-img">
+                <img src="./images/graduation.png" alt="Short Courses">
+              </div>
+              <div class="project-body text-center">
+                <h6>Short Courses Project</h6>
+                <p class="project-desc mb-0">Placeholder for your Short Courses capstone project.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="project-card short-course-card">
+              <div class="project-img-wrapper short-course-img">
+                <img src="./images/education.png" alt="Short Courses">
+              </div>
+              <div class="project-body text-center">
+                <h6>Short Courses Project</h6>
+                <p class="project-desc mb-0">Placeholder for your Short Courses capstone project.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
     </div>
   </section>
 
@@ -110,7 +284,79 @@
   <section id="tools" class="py-5">
     <div class="container">
       <h2 class="text-center mb-5">Tools</h2>
-      <!-- Your tools content remains unchanged -->
+
+      <div class="row g-5">
+
+        <!-- FRONT END -->
+        <div class="col-12 col-md-4 text-center">
+          <h4 class="mb-4">Front End</h4>
+          <div class="row g-3 justify-content-center">
+            <div class="col-6">
+              <img src="./images/html.png" alt="HTML" class="img-fluid tool-icon">
+              <p class="mt-2">HTML</p>
+            </div>
+            <div class="col-6">
+              <img src="./images/css-3.png" alt="CSS" class="img-fluid tool-icon">
+              <p class="mt-2">CSS</p>
+            </div>
+            <div class="col-6">
+              <img src="./images/bootstrap.png" alt="Bootstrap" class="img-fluid tool-icon">
+              <p class="mt-2">Bootstrap</p>
+            </div>
+            <div class="col-6">
+              <img src="./images/js.png" alt="JavaScript" class="img-fluid tool-icon">
+              <p class="mt-2">JavaScript</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- MERN STACK -->
+        <div class="col-12 col-md-4 text-center">
+          <h4 class="mb-4">MERN Stack</h4>
+          <div class="row g-3 justify-content-center">
+            <div class="col-6">
+              <img src="./images/mongodb.png" alt="MongoDB" class="img-fluid tool-icon invert">
+              <p class="mt-2">MongoDB</p>
+            </div>
+            <div class="col-6">
+              <img src="./images/nodejs.png" alt="Node.js" class="img-fluid tool-icon">
+              <p class="mt-2">Node.js</p>
+            </div>
+            <div class="col-6">
+              <img src="./images/react.png" alt="React JS" class="img-fluid tool-icon">
+              <p class="mt-2">React</p>
+            </div>
+            <div class="col-6">
+              <img src="./images/express-js.png" alt="Express JS" class="img-fluid tool-icon invert">
+              <p class="mt-2">Express</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- OTHER TOOLS -->
+        <div class="col-12 col-md-4 text-center">
+          <h4 class="mb-4">Other Tools</h4>
+          <div class="row g-3 justify-content-center">
+            <div class="col-6">
+              <img src="./images/git.png" alt="Git" class="img-fluid tool-icon">
+              <p class="mt-2">Git</p>
+            </div>
+            <div class="col-6">
+              <img src="./images/sublimetext.png" alt="Sublime Text" class="img-fluid tool-icon">
+              <p class="mt-2">Sublime</p>
+            </div>
+            <div class="col-6">
+              <img src="./images/heroku.png" alt="Heroku" class="img-fluid tool-icon">
+              <p class="mt-2">Heroku</p>
+            </div>
+            <div class="col-6">
+              <img src="./images/postman.png" alt="Postman" class="img-fluid tool-icon">
+              <p class="mt-2">Postman</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
     </div>
   </section>
 
@@ -122,19 +368,12 @@
       <div class="row g-4 justify-content-center">
         <div class="col-12 col-md-6">
           <form>
-            <input type="text" class="form-control mb-3" placeholder="Your Name" required>
-            <input type="email" class="form-control mb-3" placeholder="Your Email" required>
-            <textarea class="form-control mb-3" rows="4" placeholder="Your Message" required></textarea>
+            <input type="text" class="form-control mb-3 premium-input" placeholder="Your Name" required>
+            <input type="email" class="form-control mb-3 premium-input" placeholder="Your Email" required>
+            <textarea class="form-control mb-3 premium-input" rows="4" placeholder="Your Message" required></textarea>
 
-            <!-- ===============================
-                 FIXED: Orange Themed Button
-                 Removed Bootstrap btn-dark
-                 Added custom orange class
-            ================================ -->
-            <button class="btn btn-contact-primary w-100">
-              Send Message
-            </button>
-
+            <!-- ✅ Changed button to orange theme -->
+            <button class="btn btn-contact-primary w-100" type="submit">Send Message</button>
           </form>
         </div>
 
@@ -152,12 +391,37 @@
   </section>
 
   <!-- FOOTER -->
-  <footer class="bg-dark text-white text-center py-4">
-    <p class="mb-1 fw-bold">Norman Chingcuanco</p>
-    <p class="mb-1">Full Stack Developer</p>
-    <p class="mb-0">&copy; All Rights Reserved 2026</p>
-  </footer>
+    <footer class="bg-dark text-white text-center py-4">
+      <p class="mb-1 fw-bold">Norman Chingcuanco</p>
+      <p class="mb-1">Full Stack Developer</p>
+      <p class="mb-0">&copy; All Rights Reserved 2026</p>
+    </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-</body>
-</html>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- =========================================================
+         NEW NOTE:
+         AUTO-CLOSE MOBILE NAVBAR AFTER CLICK
+         Fixes issue where menu stays open after selecting section.
+    ========================================================== -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const navLinks = document.querySelectorAll("#navlinks .nav-link");
+        const navbarCollapse = document.getElementById("navlinks");
+
+        navLinks.forEach(function (link) {
+          link.addEventListener("click", function () {
+
+            // Only trigger collapse if menu is currently shown
+            if (navbarCollapse.classList.contains("show")) {
+              const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse);
+              bsCollapse.hide();
+            }
+          });
+        });
+      });
+    </script>
+
+  </body>
+  </html>
